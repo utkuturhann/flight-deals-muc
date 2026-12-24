@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flight-deals-muc"
+version = "0.1.0"
+description = "A cautious, source-compliant flight-deal discovery project starting from Munich."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+  "psycopg[binary]>=3.2,<4",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<9"]
+
+[tool.setuptools.packages.find]
+include = ["flight_deals*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
