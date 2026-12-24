@@ -1,0 +1,16 @@
+# Candidate feeds only. Do not enable a source until its current terms,
+# robots/access rules, and reuse/redistribution rights have been reviewed.
+# The database migration inserts these as pending and disabled.
+sources:
+  - name: Travel-Dealz RSS
+    type: rss
+    url: https://travel-dealz.de/feed/
+    access_status: pending
+    enabled: false
+    review_required: true
+  - name: Fly4free Europe RSS
+    type: rss
+    url: https://www.fly4free.com/flights/flight-deals/europe/feed/
+    access_status: pending
+    enabled: false
+    review_required: true
