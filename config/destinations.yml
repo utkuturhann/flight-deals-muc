@@ -1,0 +1,58 @@
+# Initial destination universe. All routes originate at Munich (MUC).
+# Airport codes are IATA codes; multiple airports can represent one city.
+origin: MUC
+currency: EUR
+cabin: economy
+adults: 1
+lookahead_months: 12
+trip_types:
+  - one_way
+  - round_trip
+
+destinations:
+  - LHR # London
+  - CDG # Paris
+  - FCO # Rome
+  - BCN # Barcelona
+  - AMS # Amsterdam
+  - PRG # Prague
+  - VIE # Vienna
+  - IST # Istanbul
+  - ATH # Athens
+  - LIS # Lisbon
+  - MAD # Madrid
+  - CPH # Copenhagen
+  - ARN # Stockholm
+  - OSL # Oslo
+  - ZRH # Zurich
+  - MXP # Milan
+  - DUB # Dublin
+  - BRU # Brussels
+  - NRT # Tokyo
+  - HND # Tokyo
+  - KIX # Osaka
+  - ICN # Seoul
+  - BKK # Bangkok
+  - SIN # Singapore
+  - KUL # Kuala Lumpur
+  - DPS # Bali
+  - HKG # Hong Kong
+  - TPE # Taipei
+  - DEL # Delhi
+  - BOM # Mumbai
+  - JFK # New York
+  - EWR # Newark
+  - LAX # Los Angeles
+  - SFO # San Francisco
+  - MIA # Miami
+  - YYZ # Toronto
+  - YVR # Vancouver
+  - GRU # Sao Paulo
+  - EZE # Buenos Aires
+  - CPT # Cape Town
+  - JNB # Johannesburg
+  - CAI # Cairo
+  - ZNZ # Zanzibar
+  - DXB # Dubai
+  - DOH # Doha
+  - AUH # Abu Dhabi
